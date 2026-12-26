@@ -4,9 +4,13 @@ Applied Programming Project Report
 Rock Paper Scissors Game Using C
 
 Student Name: Jomana Sameh
+
 Student ID: 251014585
+
 Student Name: Alyeldin Mohamed
+
 Student ID: 251007021
+
 Course: Applied Programming
 Programming Language: C
 Project Title: Rock Paper Scissors Game
