@@ -1,4 +1,3 @@
-Here is a ready-to-use project report for your Rock Paper Scissors game. You can copy it into Word and add your name, ID, course details, and screenshots.
 
 Applied Programming Project Report
 
